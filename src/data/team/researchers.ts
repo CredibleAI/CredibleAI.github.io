@@ -401,6 +401,17 @@ const researchersUnsorted: TeamMember[] = [
       email: "szymon.czajkowski@pw.edu.pl",
     },
   },
+  {
+    id: "karol-jurasz",
+    name: "Karol Jurasz",
+    imageUrl: "/images/team/jurasz.webp",
+    imageAlt: "Karol Jurasz",
+    tags: [],
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/in/karol-jurasz-6b263b266/",
+      email: "karol.jurasz.uzytkowe@gmail.com",
+    },
+  },
 ];
 
 export const researchers = [...researchersUnsorted].sort(
