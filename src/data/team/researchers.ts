@@ -30,6 +30,7 @@ const researchersUnsorted: TeamMember[] = [
   {
     id: "inez-okulska",
     name: "Dr. Inez Okulska",
+    affiliation: "external",
     imageUrl: "/images/team/okulska.webp",
     imageAlt: "Dr. Inez Okulska",
     tags: ["agentic AI", "LLM", "NLP", "semantics", "linguistics"],
@@ -291,8 +292,7 @@ const researchersUnsorted: TeamMember[] = [
   },
   // Interns. Marked external so they group under Collaborators; the section
   // already conveys that they are not core researchers, so their cards carry no
-  // extra marker. Photos are not supplied yet: each imageUrl points at the path
-  // the file should land on, and the card falls back to a generic avatar.
+  // extra marker.
   {
     id: "antoni-kingston",
     name: "Antoni Kingston",
@@ -367,18 +367,6 @@ const researchersUnsorted: TeamMember[] = [
     },
   },
   {
-    id: "marcin-jachmann",
-    name: "Marcin Jachmann",
-    affiliation: "external",
-    imageUrl: "/images/team/jachmann.jpg",
-    imageAlt: "Marcin Jachmann",
-    tags: ["LLM", "computer vision", "mechanistic interpretability", "model architectures"],
-    socialLinks: {
-      linkedin: "https://www.linkedin.com/in/marcinjachmann/",
-      email: "marcin.jachmann@gmail.com",
-    },
-  },
-  {
     id: "uliana-bykova",
     name: "Uliana Bykova",
     affiliation: "external",
@@ -399,6 +387,17 @@ const researchersUnsorted: TeamMember[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/szczajkowski/",
       email: "szymon.czajkowski@pw.edu.pl",
+    },
+  },
+  {
+    id: "marcin-jachmann",
+    name: "Marcin Jachmann",
+    imageUrl: "/images/team/jachmann.jpg",
+    imageAlt: "Marcin Jachmann",
+    tags: ["LLM", "computer vision", "mechanistic interpretability", "model architectures"],
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/in/marcinjachmann/",
+      email: "marcin.jachmann@gmail.com",
     },
   },
   {
