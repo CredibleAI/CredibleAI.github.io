@@ -412,6 +412,19 @@ const researchersUnsorted: TeamMember[] = [
       email: "karol.jurasz.uzytkowe@gmail.com",
     },
   },
+  {
+    id: "alexandre-quemy",
+    name: "Dr. Alexandre Quemy",
+    imageUrl: "/images/team/quemy.webp",
+    imageAlt: "Dr. Alexandre Quemy",
+    tags: ["differential geometry", "inverse problems", "mechanistic interpretability"],
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/in/aquemy/",
+      googleScholar: "https://scholar.google.com/citations?user=lspexzgAAAAJ",
+      twitter: "https://x.com/alexandre_quemy",
+      website: "https://quemy.info/",
+    },
+  },
 ];
 
 export const researchers = [...researchersUnsorted].sort(
