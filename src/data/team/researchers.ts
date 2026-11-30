@@ -406,7 +406,7 @@ const researchersUnsorted: TeamMember[] = [
     name: "Karol Jurasz",
     imageUrl: "/images/team/jurasz.webp",
     imageAlt: "Karol Jurasz",
-    tags: [],
+    tags: ["generative models", "geometry", "biomedical applications"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/karol-jurasz-6b263b266/",
       email: "karol.jurasz.uzytkowe@gmail.com",
