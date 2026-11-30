@@ -383,7 +383,7 @@ const researchersUnsorted: TeamMember[] = [
     name: "Szymon Czajkowski",
     imageUrl: "/images/team/czajkowski.jpg",
     imageAlt: "Szymon Czajkowski",
-    tags: ["NLP", "LLM", "agentic AI"],
+    tags: ["NLP", "LLM", "agentic AI", "human-centered AI", "human-AI collaboration"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/szczajkowski/",
       email: "szymon.czajkowski@pw.edu.pl",
