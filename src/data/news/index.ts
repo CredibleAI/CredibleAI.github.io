@@ -8,8 +8,10 @@ import { aiForScienceAiAsAMathematician } from "./ai-for-science-ai-as-a-mathema
 import { icml2026CcaiSeoul } from "./icml-2026-ccai-seoul";
 import { economicForumKarpacz2026 } from "./economic-forum-karpacz-2026";
 import { emnlp2026CcaiBudapest } from "./emnlp-2026-ccai-budapest";
+import { aiForScienceAiAsABiologist } from "./ai-for-science-ai-as-a-biologist";
 
 const allNews: Article[] = [
+  aiForScienceAiAsABiologist,
   emnlp2026CcaiBudapest,
   economicForumKarpacz2026,
   icml2026CcaiSeoul,
@@ -49,4 +51,5 @@ export {
   icml2026CcaiSeoul,
   economicForumKarpacz2026,
   emnlp2026CcaiBudapest,
+  aiForScienceAiAsABiologist,
 };
