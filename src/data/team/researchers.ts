@@ -11,7 +11,7 @@ const researchersUnsorted: TeamMember[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/jacek-tabor-56b23b68/",
       website: "https://jacek-tabor.u.matinf.uj.edu.pl",
-      email: "mailto:jacek.tabor@uj.edu.pl",
+      email: "jacek.tabor@uj.edu.pl",
       googleScholar: "https://scholar.google.com/citations?user=zSKYziUAAAAJ&hl=en",
     },
   },
@@ -23,7 +23,7 @@ const researchersUnsorted: TeamMember[] = [
     imageAlt: "Dr. Jacek Rogala",
     tags: ["biomedical applications"],
     socialLinks: {
-      email: "mailto:rogala.jacek@gmail.com",
+      email: "rogala.jacek@gmail.com",
       googleScholar: "https://scholar.google.pl/citations?user=nhHy0lUAAAAJ&hl=pl",
     },
   },
@@ -48,7 +48,7 @@ const researchersUnsorted: TeamMember[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/bartosz-naskręcki-60222593",
       website: "https://bnaskrecki.faculty.wmi.amu.edu.pl/",
-      email: "mailto:nasqret@gmail.com",
+      email: "nasqret@gmail.com",
       twitter: "https://x.com/nasqret",
       googleScholar: "https://scholar.google.com/citations?user=CdSaCfYAAAAJ&hl=pl",
     },
@@ -73,7 +73,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["Biomedical AI", "Medical Applications", "Computer Vision", "Interpretability"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/maciej-szymkowski-ph-d-75481a228/",
-      email: "mailto:maciej.szymkowski@pw.edu.pl",
+      email: "maciej.szymkowski@pw.edu.pl",
       googleScholar: "https://scholar.google.com/citations?user=PIMu5SsAAAAJ&hl=pl",
     },
   },
@@ -96,7 +96,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["interpretability", "tbd"],
     socialLinks: {
       website: "https://hbaniecki.com",
-      email: "mailto:h.baniecki@uw.edu.pl",
+      email: "h.baniecki@uw.edu.pl",
       googleScholar: "https://scholar.google.com/citations?user=H72DRC0AAAAJ",
     },
   },
@@ -108,7 +108,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["representation learning", "interpretability", "mechanistic interpretability"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/vladimirzaigrajew/",
-      email: "mailto:vladimir.zaigrajew.dokt@pw.edu.pl",
+      email: "vladimir.zaigrajew.dokt@pw.edu.pl",
       googleScholar: "https://scholar.google.com/citations?user=7XKIBvgAAAAJ&hl=en",
     },
   },
@@ -120,7 +120,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["generative models", "interpretability"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/bartłomiej-sobieski/",
-      email: "mailto:b.sobieski@uw.edu.pl",
+      email: "b.sobieski@uw.edu.pl",
       twitter: "https://x.com/sobieskibj_bj",
       googleScholar: "https://scholar.google.com/citations?user=ZDCPqL8AAAAJ&hl=en",
     },
@@ -134,7 +134,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["computer-aided diagnosis", "biomarkers", "AI in radiology", "research commercialization"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/bkochanski/",
-      email: "mailto:bartosz.kochanski.dokt@pw.edu.pl",
+      email: "bartosz.kochanski.dokt@pw.edu.pl",
       googleScholar: "https://scholar.google.com/citations?hl=en&user=Z2WIOZwAAAAJ",
     },
   },
@@ -159,7 +159,7 @@ const researchersUnsorted: TeamMember[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/jan-piotrowski-23553719b/",
       website: "https://jfpio.github.io/",
-      email: "mailto:jan.piotrowski@pw.edu.pl",
+      email: "jan.piotrowski@pw.edu.pl",
       twitter: "https://twitter.com/jfpio98",
       googleScholar: "https://scholar.google.com/citations?user=ddRdNlIAAAAJ",
     },
@@ -172,7 +172,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["time series", "mechanistic interpretability"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/dawid-płudowski-2a2303256/",
-      email: "mailto:dawid.pludowski@gmail.com",
+      email: "dawid.pludowski@gmail.com",
       googleScholar: "https://scholar.google.com/citations?user=HewSBiIAAAAJ&hl=pl",
     },
   },
@@ -196,7 +196,7 @@ const researchersUnsorted: TeamMember[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/michal-jan-wlodarczyk",
       website: "https://mwlodarzc.github.io",
-      email: "mailto:mwlodarzc@gmail.com",
+      email: "mwlodarzc@gmail.com",
       googleScholar: "https://scholar.google.com/citations?user=tJZaT_4AAAAJ",
     },
   },
@@ -208,7 +208,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["computer vision", "mechanistic interpretability"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/pawel-gelar/",
-      email: "mailto:pawel.gelar@gmail.com",
+      email: "pawel.gelar@gmail.com",
     },
   },
   {
@@ -219,7 +219,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["generative models", "attributions"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/jakub-grzywaczewski-5b6801236/",
-      email: "mailto:jakubzgrzywaczewski@gmail.com",
+      email: "jakubzgrzywaczewski@gmail.com",
     },
   },
   {
@@ -230,7 +230,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["generative models", "biomedical applications"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/jakub-rymarski/",
-      email: "mailto:jakub.rymarski.stud@pw.edu.pl",
+      email: "jakub.rymarski.stud@pw.edu.pl",
     },
   },
   {
@@ -241,7 +241,7 @@ const researchersUnsorted: TeamMember[] = [
     tags: ["bioinformatics", "XAI", "genetic association testing"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/piotrsuszynski",
-      email: "mailto:piotr.suszynski.dokt@pw.edu.pl",
+      email: "piotr.suszynski.dokt@pw.edu.pl",
     },
   },
   {

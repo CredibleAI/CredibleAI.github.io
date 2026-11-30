@@ -11,7 +11,7 @@ export const directors: TeamMember[] = [
       linkedin: "https://www.linkedin.com/in/pbiecek/",
       googleScholar: "https://scholar.google.pl/citations?user=Af0O75cAAAAJ&hl=en",
       twitter: "https://x.com/PrzeBiec",
-      email: "mailto:przemyslaw.biecek@pw.edu.pl",
+      email: "przemyslaw.biecek@pw.edu.pl",
       website: "http://biecek.pl/",
     },
   },
