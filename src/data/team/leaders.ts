@@ -17,7 +17,7 @@ export const leaders: TeamLeader[] = [
       linkedin: "https://www.linkedin.com/in/pbiecek/",
       googleScholar: "https://scholar.google.pl/citations?user=Af0O75cAAAAJ&hl=en",
       twitter: "https://x.com/PrzeBiec",
-      email: "mailto:przemyslaw.biecek@pw.edu.pl",
+      email: "przemyslaw.biecek@pw.edu.pl",
       website: "http://biecek.pl/",
     },
   },
@@ -71,7 +71,7 @@ export const leaders: TeamLeader[] = [
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/julek-sienkiewicz-873829",
       website: "https://jsienkiewicz.pl",
-      email: "mailto:julian.sienkiewicz@pw.edu.pl",
+      email: "julian.sienkiewicz@pw.edu.pl",
       twitter: "https://x.com/julasms",
       googleScholar: "https://scholar.google.pl/citations?user=mIwu11QAAAAJ",
     },

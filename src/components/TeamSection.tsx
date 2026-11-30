@@ -29,7 +29,7 @@ export default function TeamSection({
     if (title === "collaboration and partnerships") return "Collaboration and Partnerships";
     if (title === "focus leaders") return "Focus Leaders";
     if (title === "collaborators") return "Collaborators";
-    if (title === "alumni") return "Alumni";
+    if (title === "alumni") return "Former Members";
     return title.charAt(0).toUpperCase() + title.slice(1);
   };
 

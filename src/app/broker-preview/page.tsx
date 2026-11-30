@@ -20,7 +20,7 @@ const ABOUT_STACK = [
   "Researchers",
   "Collaborators",
   "Administration",
-  "Alumni",
+  "Former Members",
   "Our partners",
 ];
 
@@ -202,9 +202,9 @@ export default function BrokerPreviewPage() {
         title="Spotlight band"
         heading="Work with us"
         note="A dark band that runs the full width of the window, breaking the white column the whole page sits in. It is the only option that changes the page's rhythm rather than adding another block to it, and the only one that needs About's Section wrapper opened up to let a child escape the 1200px container."
-        after="Alumni"
+        after="Former Members"
       >
-        <InSitu above="Alumni" aboveCols={4} below="Our partners" belowCols={3}>
+        <InSitu above="Former Members" aboveCols={4} below="Our partners" belowCols={3}>
           <div className="w-screen relative left-1/2 -translate-x-1/2 bg-[#001f33] py-16">
             <div className="max-w-[1200px] mx-auto px-5 flex flex-col md:flex-row gap-10 md:gap-14 items-start">
               <div className="relative w-[220px] md:w-[280px] aspect-[3/4] shrink-0">
@@ -357,9 +357,9 @@ export default function BrokerPreviewPage() {
         title="How it starts"
         heading="Working with the Centre"
         note="Answers the thing that actually stops people writing the email: what happens once I send it. Sitting just above Our partners, it reads as the route by which a reader could become one of those logos. He anchors the block rather than owning every step, which is honest and leaves room for a second broker later."
-        after="Alumni"
+        after="Former Members"
       >
-        <InSitu above="Alumni" aboveCols={4} below="Our partners" belowCols={3}>
+        <InSitu above="Former Members" aboveCols={4} below="Our partners" belowCols={3}>
           <div className="flex flex-col gap-0 items-start w-full">
             <SectionHeading>Working with the Centre</SectionHeading>
             <div className="flex flex-col md:flex-row gap-8 md:gap-10 items-start mt-[30px]">
