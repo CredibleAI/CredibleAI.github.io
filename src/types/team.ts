@@ -90,6 +90,28 @@ export interface BrokerProfile {
   };
 }
 
+/**
+ * A member of the International Scientific Board. Members are external, so the card carries
+ * their affiliations and a short bio instead of research tags. photoCredit records where each
+ * photo came from and is not shown on the page.
+ */
+export interface CouncilMember {
+  id: string;
+  name: string;
+  /** Empty until the member sends a photo, which shows the generic avatar. */
+  imageUrl: string;
+  imageAlt: string;
+  /** One per line on the card. */
+  affiliations: string[];
+  bio: string;
+  photoCredit?: { text: string; url: string };
+  socialLinks?: {
+    linkedin?: string;
+    googleScholar?: string;
+    website?: string;
+  };
+}
+
 // Extended interface for team leaders on home page
 export interface TeamLeader {
   id: string;

@@ -6,9 +6,11 @@ import MissionSection from "@/components/MissionSection";
 import VisionSection from "@/components/VisionSection";
 import ValuesSection from "@/components/ValuesSection";
 import TeamLeadersSection from "@/components/TeamLeadersSection";
+import CouncilSection from "@/components/CouncilSection";
 import PartnerSection from "@/components/PartnerSection";
 import CTASection from "@/components/CTASection";
 import { leaders } from "@/data/team";
+import { council } from "@/data/team/council";
 import { navigationItems } from "@/constants/navigation";
 
 export default function Home() {
@@ -50,7 +52,20 @@ export default function Home() {
 
           {/* Our Team Section */}
           <TeamLeadersSection leaders={leaders} />
+        </div>
+      </div>
 
+      {/* International Scientific Board, on a full-width grey band */}
+      <div className="bg-[#f5f5f5] mt-[120px] md:mt-[180px] py-[120px]">
+        <div className="mx-auto max-w-[1440px] px-5 md:px-5 lg:px-[120px]">
+          <div className="max-w-[1200px] mx-auto">
+            <CouncilSection members={council} />
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-[1440px] px-5 md:px-5 lg:px-[120px] mt-[120px] md:mt-[180px]">
+        <div className="flex flex-col gap-[120px] md:gap-[180px] items-start w-full max-w-[1200px] mx-auto">
           {/* Who Supports Us Section */}
           <PartnerSection />
         </div>
