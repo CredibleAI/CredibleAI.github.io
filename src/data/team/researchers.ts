@@ -424,6 +424,29 @@ const researchersUnsorted: TeamMember[] = [
       website: "https://quemy.info/",
     },
   },
+  {
+    id: "aleksandra-gwiazda",
+    name: "Aleksandra Gwiazda",
+    imageUrl: "/images/team/gwiazda.webp",
+    imageAlt: "Aleksandra Gwiazda",
+    tags: ["generative models", "biomedical applications", "interpretability"],
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/in/aleksandra-gwiazda/",
+      email: "aleksandra.gwiazda@pw.edu.pl",
+    },
+  },
+  {
+    id: "wojciech-kretowicz",
+    name: "Wojciech Kretowicz",
+    imageUrl: "/images/team/kretowicz.webp",
+    imageAlt: "Wojciech Kretowicz",
+    tags: ["LLM", "interpretability"],
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/in/wojciech-kretowicz/",
+      googleScholar: "https://scholar.google.com/citations?user=vHd-sFoAAAAJ",
+      email: "wojciech.kretowicz@pw.edu.pl",
+    },
+  },
 ];
 
 export const researchers = [...researchersUnsorted].sort(
