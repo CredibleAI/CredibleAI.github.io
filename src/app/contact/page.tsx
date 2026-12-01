@@ -23,7 +23,7 @@ export default function ContactPage() {
                 </p>
               </div>
               <div className="font-sans text-[18px] font-normal leading-[1.6] whitespace-pre-wrap">
-                <p className="mb-0">ccai@pw.edu.pl</p>
+                <p className="mb-0">sekretariat.ccai@pw.edu.pl</p>
                 <p className="mb-0">&nbsp;</p>
                 <p className="mb-0">ul. Rektorska 4</p>
                 <p>00-614 Warszawa</p>
