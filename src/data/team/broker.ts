@@ -32,7 +32,7 @@ export const commercialization: BrokerProfile[] = [
     tags: ["industry collaboration", "tech transfer"],
     socialLinks: {
       linkedin: "https://www.linkedin.com/in/pebepe/",
-      email: "ccai@pw.edu.pl",
+      email: "sekretariat.ccai@pw.edu.pl",
     },
   },
 ];

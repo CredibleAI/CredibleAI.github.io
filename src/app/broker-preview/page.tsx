@@ -9,7 +9,7 @@ import { focusLeaders } from "@/data/team";
 const PHOTO = "/images/team/biczyk.webp";
 const NAME = "Piotr Biczyk";
 const ROLE = "Scientific Broker";
-const CONTACT = "ccai@pw.edu.pl";
+const CONTACT = "sekretariat.ccai@pw.edu.pl";
 
 // The About page renders these in this order, from SECTION_ORDER in about/page.tsx
 // plus the header and partner blocks that bracket them.
